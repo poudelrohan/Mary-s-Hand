@@ -1,6 +1,6 @@
 # Mary's Hand
 
-A community food-sharing iOS app for the BCU and Daytona Beach area. Built for the Apple HBCU C2 Design Challenge 2026, where it placed **1st among 23 HBCUs**.
+A community food-sharing iOS app for the BCU and Daytona Beach area. Built for the Apple HBCU C2 Design Challenge 2026, where it **tied for 1st among 23 HBCUs**.
 
 ## Demo
 
@@ -12,7 +12,7 @@ Direct link: <https://youtu.be/cG_ueQ8u3bo>
 
 Mary's Hand **tied for 1st place** among 23 HBCUs at the Apple Design Challenge 2026, hosted at Tennessee State University.
 
-- [Live presentation of Mary's Hand](https://youtu.be/zocNbwMiMbU?t=5858) — our team walks through the app and design decisions on stream.
+- [Live presentation of Mary's Hand](https://youtu.be/zocNbwMiMbU?t=5858) — I walk through the app and my design decisions on stream.
 - [Winners announcement](https://youtu.be/UGu7XQpAOKw?t=1926) — the tied-for-1st result announced live.
 
 ## Status: MVP
@@ -71,4 +71,4 @@ Mary's Hand connects people who have extra food with people who need it, focused
 
 ## Credits
 
-Built by a five-person Agile team during the Apple HBCU C2 Initiative at Bethune-Cookman University, with mentorship from NASA and Disney engineers.
+Designed and built solo by Rohan Poudel for the Apple HBCU C2 Design Challenge 2026, representing Bethune-Cookman University.
